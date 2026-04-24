@@ -1,0 +1,7 @@
+langchain
+langchain-ollama
+redis
+chromadb
+pydantic
+python-dotenv
+tiktoken

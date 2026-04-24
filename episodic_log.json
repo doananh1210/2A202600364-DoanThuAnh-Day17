@@ -1,0 +1,79 @@
+[
+  {
+    "timestamp": "2026-04-24T12:43:57.885614",
+    "user_id": "user_123",
+    "query": "Tôi thích Python, không thích Java. Bạn có thể giúp tôi viết code được không?",
+    "response": "Rất hân hạnh! Tôi rất sẵn sàng giúp đỡ bạn với Python!\n\nVậy, bạn cần tôi làm gì? Muốn tôi trợ giúp với một vấn đề cụ thể hay chỉ muốn tôi cho bạn một mã nguồn mẫu?\n\n Cho biết và tôi sẽ cố gắng giúp bạn càng sớm càng tốt!",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:44:15.122571",
+    "user_id": "user_123",
+    "query": "Tôi bị dị ứng với sữa bò.",
+    "response": "Tạm biệt, không có vấn đề! Tôi rất quan tâm đến sức khỏe của bạn.\n\nVậy, không có vấn đề về sữa bò, tôi vẫn sẵn sàng trợ giúp bạn với Python. Bạn có thể chia sẻ với tôi vấn đề gì hay cần tôi trợ giúp với một vấn đề cụ thể?",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:44:52.407609",
+    "user_id": "user_123",
+    "query": "À nhầm, tôi bị dị ứng đậu nành chứ không phải sữa bò. Nhớ kỹ nhé!",
+    "response": "Xin lỗi! Tôi ghi nhớ rằng bạn bị dị ứng với đậu nành, không phải là sữa bò.\n\nVậy, không có vấn đề về đậu nành, chúng ta lại tiếp tục với Python, phải không? Bạn có thể chia sẻ với tôi vấn đề gì hay cần tôi trợ giúp với một vấn đề cụ thể?",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:45:39.855157",
+    "user_id": "user_123",
+    "query": "Tôi nên ăn gì cho bữa tối để an toàn?",
+    "response": "Rất hân hạnh! Tôi giúp bạn với những gợi ý về ẩm thực an toàn!\n\nVậy, vì bạn bị dị ứng với đậu nành, tôi khuyên bạn nên tránh các sản phẩm có chứa đậu nành như:\n\n* Sữa đậu nành\n* Nước ép đậu nành\n* Món ăn được làm từ đậu nành\n\nThay vào đó, bạn có thể chọn những món ăn sau:\n\n* Món ăn không chứa đậu nành như gà, thịt bò, cá, tôm...\n* Món ăn được chế biến từ thực phẩm khác nhau như rau, củ, quả, hạt...\n\nHãy chọn một món ăn an toàn và phù hợp với khẩu vị của bạn!\n\nLưu ý: Nếu có vấn đề về sức khỏe, hãy tham khảo ý kiến của bác sĩ để đảm bảo sức khỏe của mình.",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:46:58.271456",
+    "user_id": "user_123",
+    "query": "Tôi đang thử dùng async/await nhưng thấy rất rối, nó hoạt động thế nào vậy?",
+    "response": "Rất hân hạnh! Tôi sẽ giúp bạn với những vấn đề về async/await!\n\nAsync/await là một cách viết code để tạo ra các hàm hoạt động như sync (synchronous) trong khi thực tế chúng lại là async (asynchronous). Async/await được sử dụng để tạo ra hiệu suất cao và dễ dàng quản lý code.\n\nTóm lại, async/await giúp bạn:\n\n* Tạo ra các hàm hoạt động như sync\n* Dễ dàng quản lý code\n* Hiệu suất cao\n\nVậy, nếu bạn có vấn đề về async/await, hãy chia sẻ với tôi và tôi sẽ cố gắng trợ giúp bạn càng sớm càng tốt!",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:48:54.359744",
+    "user_id": "user_123",
+    "query": "Cho tôi một ví dụ về async/await trong code sắp xếp mảng của tôi.",
+    "response": "Rất hân hạnh! Tôi sẽ cho bạn một ví dụ về async/await trong Python để sắp xếp mảng!\n\nVí dụ:\n```\nimport asyncio\nimport random\n\nasync def generate_random_numbers(n):\n    numbers = [random.randint(1, 100) for _ in range(n)]\n    await asyncio.sleep(1)  # simulate some work\n    return numbers\n\nasync def sort_numbers(numbers):\n    numbers.sort()\n    return numbers\n\nasync def main():\n    numbers = await generate_random_numbers(10)\n    print(f\"Generated numbers: {numbers}\")\n    sorted_numbers = await sort_numbers(numbers)\n    print(f\"Sorted numbers: {sorted_numbers}\")\n\nasyncio.run(main())\n```\nTrong ví dụ trên, chúng ta có hai hàm async: `generate_random_numbers` và `sort_numbers`. Hàm `generate_random_numbers` sinh ra một mảng ngẫu nhiên và chờ 1 giây trước khi trả về. Hàm `sort_numbers` sắp xếp mảng đã được tạo ra.\n\nHàm `main` gọi hai hàm async này và in kết quả.\n\nTrong Python, bạn có thể sử dụng async/await để viết code như trên, giúp các hàm hoạt động như sync và giảm thiểu độ phức tạp của code!\n\nLưu ý: Mặc dù ví dụ trên đơn giản, nhưng async/await được sử dụng rộng rãi trong nhiều lĩnh vực, bao gồm mạng, lưu trữ dữ liệu, xử lý công việc...",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:49:10.812715",
+    "user_id": "test_user_0",
+    "query": "My name is Alice.",
+    "response": "Chào Alice! Rất hân hạnh được gặp bạn. Tôi là một trợ lý AI hữu ích, sẽ giúp bạn trong những nhiệm vụ và câu hỏi của mình. Hãy nói ra điều gì bạn cần giúp đỡ, tôi sẽ cố gắng trả lời đến mức độ tốt nhất có thể.",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:49:26.076144",
+    "user_id": "test_user_0",
+    "query": "What is my name?",
+    "response": "Alice! Đó là tên của bạn, đúng không?",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:50:05.342863",
+    "user_id": "test_user_1",
+    "query": "I love spicy food but hate onions.",
+    "response": "Chúa ơi! You're a fan of spicy food, but unfortunately, you have to steer clear of onions. That's okay, there are plenty of other delicious options out there that can satisfy your cravings!\n\nHave you tried Korean cuisine? They have an amazing array of spicy dishes that don't typically include onions. Their famous kimchi stew, for example, is a flavor bomb just waiting to be devoured! Or if you prefer something a bit milder, you could try some Thai red curry or Szechuan hot pot.\n\nWhat do you say? Would you like more recommendations or have any specific cuisines in mind that you'd like to explore?",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:52:02.594783",
+    "user_id": "test_user_1",
+    "query": "What should I order at a Thai restaurant?",
+    "response": "Món Thái delicious! As someone who loves spicy food but hates onions, here are some onion-free and spicy options you might enjoy:\n\n1. Tom Yum soup: A classic Thai soup made with prawns, lemongrass, lime leaves, and chilies. You can ask them to hold the onions or substitute with mushrooms instead.\n2. Green Curry with chicken or pork: This creamy curry is made with coconut milk, green chilies, and your choice of protein. Just be sure to request no onions!\n3. Drunken Noodles (Pad Kee Mao): Stir-fried noodles with your choice of protein (chicken, beef, or pork), Thai basil, and chilies. Onions are usually absent in this dish.\n4. Massaman Curry: A rich and slightly sweet curry made with beef or chicken, potatoes, peanuts, and a blend of spices. It's often onion-free, but double-check to be sure!\n5. Som Tam (Papaya Salad): A spicy and sour salad made with shredded green papaya, tomatoes, chilies, and fermented fish sauce. Onions are not typically included in this dish.\n\nRemember to always inform your server about your onion aversion, and they'll do their best to accommodate you! Enjoy your meal!",
+    "metadata": {}
+  },
+  {
+    "timestamp": "2026-04-24T12:53:59.342805",
+    "user_id": "test_user_2",
+    "query": "I'm working on a React project.",
+    "response": "Mạnh! Bạn đang làm một dự án React, phải không?\n\nTôi có thể giúp gì cho bạn trong quá trình phát triển của dự án? Bạn đang gặp vấn đề gì với React hay các module khác như Redux, React Router...? Hãy chia sẻ ý tưởng và khó khăn của bạn, tôi sẽ cố gắng trợ giúp đến mức tối đa!",
+    "metadata": {}
+  }
+]
